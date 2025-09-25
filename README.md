@@ -94,8 +94,8 @@ This project is provided for research purposes without warranty. Please read [LI
 
 ## Contact
 
-For questions or collaborations, please contact:
+For questions or collaborations, please contact.
 
-Atharva Kanchan  
-Email: [athatvakanchan959@gmail.com]  
-GitHub: [https://github.com/atharvakanchan25]
+Sumeet Ghige 
+Email: [sumeetghige@gmail.com]  
+GitHub: [https://github.com/Sumeet8767]
